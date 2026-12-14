@@ -75,6 +75,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/Gokul1-6/leetcode_solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0171-excel-sheet-column-number](https://github.com/Gokul1-6/leetcode_solutions/tree/master/0171-excel-sheet-column-number) |
 | [0509-fibonacci-number](https://github.com/Gokul1-6/leetcode_solutions/tree/master/0509-fibonacci-number) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/Gokul1-6/leetcode_solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Gokul1-6/leetcode_solutions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Gokul1-6/leetcode_solutions/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/Gokul1-6/leetcode_solutions/tree/master/3518-smallest-palindromic-rearrangement-ii) |
@@ -141,6 +142,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/Gokul1-6/leetcode_solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0238-product-of-array-except-self](https://github.com/Gokul1-6/leetcode_solutions/tree/master/0238-product-of-array-except-self) |
 | [0658-find-k-closest-elements](https://github.com/Gokul1-6/leetcode_solutions/tree/master/0658-find-k-closest-elements) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/Gokul1-6/leetcode_solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Gokul1-6/leetcode_solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Gokul1-6/leetcode_solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Gokul1-6/leetcode_solutions/tree/master/2778-sum-of-squares-of-special-elements) |
