@@ -10,6 +10,7 @@
 | [0042-trapping-rain-water](https://github.com/Gokul1-6/leetcode_solutions/tree/master/0042-trapping-rain-water) |
 | [0141-linked-list-cycle](https://github.com/Gokul1-6/leetcode_solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Gokul1-6/leetcode_solutions/tree/master/0142-linked-list-cycle-ii) |
+| [0658-find-k-closest-elements](https://github.com/Gokul1-6/leetcode_solutions/tree/master/0658-find-k-closest-elements) |
 | [0844-backspace-string-compare](https://github.com/Gokul1-6/leetcode_solutions/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/Gokul1-6/leetcode_solutions/tree/master/0876-middle-of-the-linked-list) |
 | [3794-reverse-string-prefix](https://github.com/Gokul1-6/leetcode_solutions/tree/master/3794-reverse-string-prefix) |
@@ -122,6 +123,7 @@
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Gokul1-6/leetcode_solutions/tree/master/0056-merge-intervals) |
+| [0658-find-k-closest-elements](https://github.com/Gokul1-6/leetcode_solutions/tree/master/0658-find-k-closest-elements) |
 | [1096-brace-expansion-ii](https://github.com/Gokul1-6/leetcode_solutions/tree/master/1096-brace-expansion-ii) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Gokul1-6/leetcode_solutions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Gokul1-6/leetcode_solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -138,6 +140,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Gokul1-6/leetcode_solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Gokul1-6/leetcode_solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0238-product-of-array-except-self](https://github.com/Gokul1-6/leetcode_solutions/tree/master/0238-product-of-array-except-self) |
+| [0658-find-k-closest-elements](https://github.com/Gokul1-6/leetcode_solutions/tree/master/0658-find-k-closest-elements) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Gokul1-6/leetcode_solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Gokul1-6/leetcode_solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Gokul1-6/leetcode_solutions/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -156,6 +159,7 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Gokul1-6/leetcode_solutions/tree/master/0035-search-insert-position) |
+| [0658-find-k-closest-elements](https://github.com/Gokul1-6/leetcode_solutions/tree/master/0658-find-k-closest-elements) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Gokul1-6/leetcode_solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 ## Memoization
 |  |
@@ -166,6 +170,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Gokul1-6/leetcode_solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0658-find-k-closest-elements](https://github.com/Gokul1-6/leetcode_solutions/tree/master/0658-find-k-closest-elements) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Gokul1-6/leetcode_solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Gokul1-6/leetcode_solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 ## Linked List
@@ -243,4 +248,8 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Gokul1-6/leetcode_solutions/tree/master/0042-trapping-rain-water) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0658-find-k-closest-elements](https://github.com/Gokul1-6/leetcode_solutions/tree/master/0658-find-k-closest-elements) |
 <!---LeetCode Topics End-->
