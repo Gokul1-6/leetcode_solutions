@@ -145,6 +145,7 @@
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Gokul1-6/leetcode_solutions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Gokul1-6/leetcode_solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Gokul1-6/leetcode_solutions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
+| [1480-running-sum-of-1d-array](https://github.com/Gokul1-6/leetcode_solutions/tree/master/1480-running-sum-of-1d-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Gokul1-6/leetcode_solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3524-find-x-value-of-array-i](https://github.com/Gokul1-6/leetcode_solutions/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/Gokul1-6/leetcode_solutions/tree/master/3525-find-x-value-of-array-ii) |
@@ -205,6 +206,7 @@
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/Gokul1-6/leetcode_solutions/tree/master/0238-product-of-array-except-self) |
+| [1480-running-sum-of-1d-array](https://github.com/Gokul1-6/leetcode_solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Gokul1-6/leetcode_solutions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 ## Quicksort
 |  |
